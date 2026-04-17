@@ -1,0 +1,27 @@
+.inputGroup {
+  display: flex;
+  align-items: center;
+  border: 0.0625rem solid var(--text-muted);
+  border-radius: 0.5rem;
+  height: 3rem;
+  padding: 0 0.75rem;
+}
+
+.inputGroup:focus-within {
+  border-color: var(--primary-color);
+}
+
+.icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--text-muted);
+  margin-right: 0.5rem;
+}
+
+.input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-main);
+  width: 100%;
+}

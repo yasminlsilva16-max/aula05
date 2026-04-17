@@ -1,0 +1,15 @@
+html {
+  font-size: 100%; /* 16px */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: Arial, sans-serif;
+}
